@@ -1,0 +1,20 @@
+"use client"
+import { Button } from '@/components/ui/button'
+import Image from 'next/image'
+import Link from 'next/link'
+import React from 'react'
+import order from "../../../../../public/images/order.svg"
+
+function SuccessPage() {
+  return (
+    <div className='w-full h-[60vh] flex items-center justify-center flex-col'>
+        <Image src={order} alt='success' width={300} height={300}/>
+        <h1 className='mb-8 text-3xl mt-2 font-bold uppercase text-green-600'>Order Successful</h1>
+        <Link href="/">
+        <Button>Go To Home</Button>
+        </Link>
+    </div>
+  )
+}
+
+export default SuccessPage
